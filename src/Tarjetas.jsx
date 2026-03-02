@@ -101,7 +101,7 @@ class App extends React.Component {
             this.setState({ data: arreglo, modalActualizar: false });
         }
     };
-
+//lo puse a cambiar la estructura del return para que quedara con lo respectivo de datos
     render() {
         return (
             <>
